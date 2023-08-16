@@ -1,0 +1,1 @@
+[SISTEMAS OPERATIVOS.pdf](https://github.com/JosemanuelE/PRACTICA-1/files/12361517/SISTEMAS.OPERATIVOS.pdf)
